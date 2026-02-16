@@ -1,0 +1,4 @@
+python-binance>=1.0.17
+rich>=13.7.0
+questionary>=2.0.1
+requests>=2.31.0
